@@ -1,0 +1,9 @@
+[language-server.example]
+command = "hoverglot"
+args = []
+
+[[language]]
+name = "example"
+scope = "source.lang"
+language-servers = ["example"]
+file-types = ["example"]
